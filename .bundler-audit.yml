@@ -1,0 +1,5 @@
+# GHSA-8474-xrp6-wh69 is fixed only in activesupport 8.0.5.2 and 8.1.4.1, which need
+# Ruby 3.2+, while this lockfile must still install on Ruby 3.1. Active Support is
+# pulled in only by rubocop-rails for linting, and resol never loads it.
+ignore:
+  - GHSA-8474-xrp6-wh69
